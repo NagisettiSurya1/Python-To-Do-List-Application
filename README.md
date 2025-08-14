@@ -31,5 +31,5 @@ Follow these steps to run the project locally:
 ### 📥 Clone the Repository
 
 ```bash
-git clone 
-cd 
+git clone https://github.com/NagisettiSurya1/Python-To-Do-List-Application
+cd Python-To-Do-List-Application
